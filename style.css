@@ -1,0 +1,106 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #080d1b;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.game-container {
+    width: 90%;
+    max-width: 550px;
+    padding: 35px 25px;
+    text-align: center;
+    background: #111b31;
+    border: 1px solid #168cff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #087bff55;
+}
+
+h1 {
+    color: #36a2ff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #b5c7df;
+    margin-bottom: 30px;
+}
+
+.score-board, .choices {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.score-board h3, .choice-box h3 {
+    color: #36a2ff;
+    margin-bottom: 12px;
+}
+
+.score-board span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.choice-box div {
+    font-size: 55px;
+    margin-top: 10px;
+}
+
+#result {
+    margin: 25px 0;
+    color: #36a2ff;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.buttons button {
+    background: #172b49;
+    color: white;
+    border: 1px solid #168cff;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 17px;
+    cursor: pointer;
+    min-width: 105px;
+    line-height: 1.8;
+}
+
+.buttons button:hover {
+    background: #087bff;
+    transform: translateY(-3px);
+}
+
+.reset {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #087bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.rules {
+    margin-top: 25px;
+    color: #9eb1ca;
+    font-size: 12px;
+}
